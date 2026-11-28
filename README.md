@@ -1,17 +1,48 @@
-# week14_static_ui
+# Study Planner – Week 14 Flutter Static UI
 
-A new Flutter project.
+**Course:** PC16 – Mobile Development with Lab
+**Activity:** Week 14: Flutter Foundations & Static UI (Part 2)
+**Student:** [Last Name, First Name]
 
-## Getting Started
+A two-screen static Flutter prototype of the Study Planner app, based on my Week 2 Figma design.
 
-This project is a starting point for a Flutter application.
+## Screens
 
-A few resources to get you started if this is your first Flutter project:
+| Screen | File |
+|---|---|
+| Home (today's tasks) | `lib/screens/home_screen.dart` |
+| Calendar | `lib/screens/calendar_screen.dart` |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+**Original design (Figma):** [paste your Figma link here]
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to preview each screen
+
+Navigation is intentionally not implemented, since this is a static UI activity. To preview a screen, change one line in `lib/main.dart`:
+
+```dart
+const bool showCalendarScreen = false; // false = Home, true = Calendar
+```
+
+1. Set it to `false` for the Home screen or `true` for the Calendar screen.
+2. Run `flutter run -d chrome`, or press `R` in the terminal to hot restart.
+
+## Widgets used
+
+`Scaffold`, `Stack` and `Positioned` (layered background, "+" button and nav bar), `Column`, `Row`, `Expanded`, `Container`, `SingleChildScrollView`, `GridView`, `Image.asset`, `Padding`, `SizedBox` and `Icon`.
+
+## Project structure
+
+```
+lib/
+├── main.dart
+├── theme/app_theme.dart
+├── screens/
+└── widgets/
+assets/images/
+```
+
+## Notes
+
+- Colors and text styles are shared through `ThemeData` in `lib/theme/app_theme.dart`.
+- The Calendar's selected date uses the theme's olive accent instead of Figma's purple, for consistency with the green palette.
+- Buttons and fields are visual only. Navigation and interactions come in a later lesson.
