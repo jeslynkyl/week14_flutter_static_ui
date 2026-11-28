@@ -6,7 +6,7 @@ import 'screens/calendar_screen.dart';
 
 void main() => runApp(const StudyPlannerApp());
 
-const bool showCalendarScreen = true;
+const bool showCalendarScreen = false;
 
 class StudyPlannerApp extends StatelessWidget {
   const StudyPlannerApp({super.key});
